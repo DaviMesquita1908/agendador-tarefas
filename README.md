@@ -6,6 +6,19 @@ Esta API faz parte de um sistema de gerenciamento e agendamento de tarefas desen
 
 A aplicação utiliza MongoDB para persistência de dados e Spring Security para implementar mecanismos de segurança baseados em autenticação JWT.
 
+```mermaid
+flowchart TD
+    A[Cliente / Frontend] --> B[BFF]
+
+    B --> C[API de Usuários]
+    B --> D[API de Agendamento de Tarefas]
+    B --> E[API de Notificações]
+
+    C --> F[(PostgreSQL)]
+    D --> G[(MongoDB)]
+    E --> H[Envio de E-mails]
+```
+
 ## Tecnologias Utilizadas
 
 - Java
